@@ -16,6 +16,6 @@ Include gadgets full of calcium and Vitamin Okay, says the Japanese researchers.
 To relax the strained muscles, massaging the whole back with mint or eucalyptus oil is effective. Such oils with their medicinal properties release the pressure and provides a chilled effect.
 
 ### Use Inversion therapy 
-Inversion therapy for back pain relief is start since 80. Day by day its now one of the most popular therapy to relief back pain. Using inversion table anyone can relief back pain without help by anyone. It is also natural tool. No side effect at all.
+[Inversion therapy for back pain relief](http://www.inversiontableadviser.com/) is start since 80. Day by day its now one of the most popular therapy to relief back pain. Using inversion table anyone can relief back pain without help by anyone. It is also natural tool. No side effect at all.
 
 Just by following fundamental wellbeing rules you can dramatically prevent again pain. Measure and helpful, and one can undertake good attitudes within the workplace. Swimming and cycling are the two processes which assist in recovering from a back injury. Then again, may be sports activities comparable to golf again pressure, and thus ought to be avoided. Yoga can be useful within the apply of good attitudes and cut back again ache.
